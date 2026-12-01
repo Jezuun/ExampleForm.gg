@@ -1,0 +1,53 @@
+[
+ 
+    {
+        "id": 1,
+        "name": "User One",
+        "email": "user1@example.com",
+        "phone": "438-274-6193",
+        "username": "user1"
+    },
+    {
+        "id": 2,
+        "name": "Admin",
+        "email": "admin@example.com",
+        "phone": "514-836-4027",
+        "username": "admin"
+    },
+    {
+        "id": 3,
+        "name": "Support Staff",
+        "email": "support@example.com",
+        "phone": "450-619-3358",
+        "username": "support"
+    },
+    {
+        "id": 4,
+        "name": "Test User",
+        "email": "test@example.com",
+        "phone": "579-342-8861",
+        "username": "testuser"
+    },
+    {
+        "id": 5,
+        "name": "Guest Account",
+        "email": "guest@example.com",
+        "phone": "418-753-2904",
+        "username": "guest"
+    },
+    {
+        "id": 6,
+        "name": "Staff Member",
+        "email": "staff@example.com",
+        "phone": "819-468-7152",
+        "username": "staff"
+    },
+    {
+        "id": 7,
+        "name": "Demo User",
+        "email": "demo@example.com",
+        "phone": "514-927-5386",
+        "username": "demo"
+    }
+
+]
